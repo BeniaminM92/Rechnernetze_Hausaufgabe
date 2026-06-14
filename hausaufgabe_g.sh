@@ -50,7 +50,7 @@ for i in $(seq 3 $((NUMTASKS + 2))); do
     TOTAL=$((TOTAL + POINTS))
 done
 
-echo "Ergebnis für $FIRSTNAME $FAMILYNAME:"
+echo "Result for $FIRSTNAME $FAMILYNAME:"
 echo "+---------+----------+"
 
 # Für jede Aufgabe eine Visualisierung mit "#"-Zeichen ausgeben
@@ -63,11 +63,11 @@ for i in $(seq 1 $NUMTASKS); do
         HASHES="${HASHES}#"
     done
 
-    printf "| %-7s |%-10s|\n" "Aufgabe $i" "$HASHES"
+    printf "| %-7s |%-10s|\n" "Task $i" "$HASHES"
 done
 
 echo "+---------+----------+"
-printf "| %-7s | %8s |\n" "Gesamt" "$TOTAL"
+printf "| %-7s | %8s |\n" "Total" "$TOTAL"
 echo "+---------+----------+"
 
 rm "$TMPFILE"   # temporäre Datei entfernen

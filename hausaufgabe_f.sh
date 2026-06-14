@@ -39,5 +39,5 @@ while read line; do
 
 done < "$TMPFILE"
 
-echo "Student mit höchster Punktzahl: $MAXSCORE Punkte: $NAMES"
+echo "Highest score students with $MAXSCORE points: $NAMES"
 rm "$TMPFILE"   # temporäre Datei entfernen

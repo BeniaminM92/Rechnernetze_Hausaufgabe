@@ -30,7 +30,7 @@ for i in $(seq 1 $NUMTASKS); do
     done < "$TMPFILE"
 
     AVG=$((SUM / STUDENTS))          # Durchschnitts-Berechnung
-    echo "Aufgabe $i: $AVG Punkte"
+    echo "Task $i: $AVG points"
 done
 
 # Aufräumen: temporäre Datei löschen

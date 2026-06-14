@@ -14,7 +14,7 @@ HEADER=$(zcat "$INPUTFILE" | head -1)
 NUMCOLS=$(echo "$HEADER" | tr ";" "\n" | wc -l)
 NUMTASKS=$((NUMCOLS - 2))         # zwei erste Spalten = Namen
 
-echo "Vorname;Nachname;Gesamtpunkte;Note" > "$SCRIPTDIR/ergebnisse.csv"  # Ausgabedatei mit Noten
+echo "Firstname;Familyname;Total;Grade" > "$SCRIPTDIR/ergebnisse.csv"  # Ausgabedatei mit Noten
 
 # Datenzeilen verarbeiten: Namen extrahieren, Total berechnen und Note zuordnen
 zcat "$INPUTFILE" | tail -n +2 | while read line; do
